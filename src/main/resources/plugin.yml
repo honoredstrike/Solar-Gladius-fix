@@ -1,0 +1,13 @@
+name: SunSword
+version: '${version}'
+main: dev.sunsword.SunSwordPlugin
+api-version: '1.21'
+description: The Sun Sword - solar slashes, fire shockwave and a sun beam ultimate.
+commands:
+  sunsword:
+    description: Give the Sun Sword
+    usage: /sunsword [player]
+    permission: sunsword.give
+permissions:
+  sunsword.give:
+    default: op

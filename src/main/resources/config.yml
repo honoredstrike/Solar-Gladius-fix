@@ -1,0 +1,30 @@
+# Sun Sword settings. Damage values are raw (before armor). 2.0 = 1 heart.
+
+passive:
+  bonus-health: 10.0          # +5 hearts while held in main hand
+  fire-resistance: true
+
+slash:                        # Right-click
+  range: 15.0                 # blocks
+  damage: 8.0
+  fire-ticks: 60
+  cooldown-seconds: 1.5
+
+shockwave:                    # Sneak + right-click
+  radius: 8.0                 # blocks
+  damage: 6.0
+  fire-ticks: 100
+  knockback: 1.1
+  cooldown-seconds: 10
+
+ultimate:                     # Swap-hand key (F)
+  range: 60.0                 # how far you can aim the beam
+  radius: 3.5                 # beam width
+  warning-ticks: 30           # 1.5s telegraph before it hits
+  # Damage dealt to a player in full Netherite + Protection IV (no Resistance effect).
+  # The beam is magic damage: it ignores armor points and shields but Protection still
+  # reduces it (4x Prot IV = 64%). The plugin works out the raw damage from this number:
+  # 16.0 -> 44.4 raw, so unprotected players take far more.
+  damage-vs-maxed-armor: 16.0   # 8 hearts
+  fire-ticks: 200
+  cooldown-seconds: 60
